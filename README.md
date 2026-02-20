@@ -95,6 +95,7 @@ AppData\Roaming
 
 This confirmed persistence via Startup Folder autorun.
 
+![Image Alt](https://github.com/nileshmethri/Endpoint-Trojan-Malware-Detection-and-Incident-Response/blob/d74135001ab6abe3ab1b4fe9dfa511b860333b01/client32(p1).png)
 ---
 
 ## 🛠️ Incident Response Actions
