@@ -19,6 +19,8 @@ The project demonstrates practical SOC Analyst responsibilities including alert 
 * Validate remediation
 * Document Indicators of Compromise (IOCs)
 
+## Tools Used
+* Virustotal and AnyRun
 ---
 
 ## 🚨 Detection Summary
@@ -58,7 +60,9 @@ Identified suspicious executable:
 ```
 remcmdstub.exe
 ```
-## screenshot: ![Image Alt](https://github.com/nileshmethri/Endpoint-Trojan-Malware-Detection-and-Incident-Response/blob/2175c4d82e5f9fd0553f7fabf9ecf384d0c04552/anyrun.png)
+## screenshot:1 ![Image Alt](https://github.com/nileshmethri/Endpoint-Trojan-Malware-Detection-and-Incident-Response/blob/2175c4d82e5f9fd0553f7fabf9ecf384d0c04552/anyrun.png)
+## screenshot:2 ![Image Alt](https://github.com/nileshmethri/Endpoint-Trojan-Malware-Detection-and-Incident-Response/blob/bac5b899fd1a6fc0c9c34a653f106f54e2dcf0ee/virustotal.png)
+
 Indicators:
 
 * Recently created file
