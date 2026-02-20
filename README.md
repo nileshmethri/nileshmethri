@@ -85,6 +85,7 @@ Discovered malicious shortcut:
 ```
 client32
 ```
+## screenshot:![Image Alt](https://github.com/nileshmethri/Endpoint-Trojan-Malware-Detection-and-Incident-Response/blob/605a1fb4fe58a8f057546d31552c748f33dcc9c0/client32.png)
 
 The shortcut target referenced:
 
