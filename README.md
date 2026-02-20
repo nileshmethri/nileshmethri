@@ -58,7 +58,7 @@ Identified suspicious executable:
 ```
 remcmdstub.exe
 ```
-
+## screenshot: ![Image Alt](https://github.com/nileshmethri/Endpoint-Trojan-Malware-Detection-and-Incident-Response/blob/2175c4d82e5f9fd0553f7fabf9ecf384d0c04552/anyrun.png)
 Indicators:
 
 * Recently created file
